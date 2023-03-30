@@ -29,3 +29,5 @@ Hiermee is het mogelijk om `options` binnen een `select` te groeperen. Dit was w
 
 ## Code & Design review + we love web
 > vrijdag 31 maart 2023
+
+Deze week sloten we af met de tweede code en design review van deze sprint. Ook nam ik vandaag mijn oude Toshiba laptop uit 2015 mee.
