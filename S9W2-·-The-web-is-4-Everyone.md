@@ -24,5 +24,5 @@ server.use(express.urlencoded({
 ## Differentiatie
 > donderdag 30 maart 2023
 
-Code & Design review + we love web
+## Code & Design review + we love web
 > vrijdag 31 maart 2023
