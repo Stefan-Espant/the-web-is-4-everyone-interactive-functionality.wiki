@@ -7,13 +7,19 @@ Afgelopen maandag was ik ziek tijdens de briefing. Gelukkig hadden mijn docenten
 > dinsdag 21 maart 2023
 
 Dinsdag werkte ik vanuit huis en importeerde ik `node` en dupliceerde ik het werk uit het vorige project. 
+Ook maakte ik al diverse schetsen deze dag. 
 
 ## Workshop UI states formulieren
 > woensdag 22 maart 2023
 
+Vandaag kregen we een workshop hoe we data konden posten naar de API. 
+
 ## Workshop over Progressive enhancement
 > donderdag 23 maart 2023
 
-## Code/Design-review
+
+
+## Code & Design-review
 > vrijdag 24 maart 2023
 
+Vandaag was de eerste code en design review van de week. Ik presenteerde vandaag mijn werk aan een aantal medestudenten wat ik tot zover heb opgezet. 
