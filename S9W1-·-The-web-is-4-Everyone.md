@@ -17,9 +17,10 @@ Vandaag kregen we een workshop hoe we data konden posten naar de API.
 ## Workshop over Progressive enhancement
 > donderdag 23 maart 2023
 
-
-
 ## Code & Design-review
 > vrijdag 24 maart 2023
 
 Vandaag was de eerste code en design review van de week. Ik presenteerde vandaag mijn werk aan een aantal medestudenten wat ik tot zover heb opgezet. 
+
+<img width="923" alt="Schermafbeelding 2023-03-30 om 23 07 26" src="https://user-images.githubusercontent.com/89298385/228964751-5088dc45-dcb3-49b9-bcba-609c894ece02.png">
+
