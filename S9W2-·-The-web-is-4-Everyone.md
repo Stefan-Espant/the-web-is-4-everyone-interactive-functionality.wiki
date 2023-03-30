@@ -20,6 +20,9 @@ server.use(express.urlencoded({
 	extended: true
 }));
 ```
+Tot slot heb ik ook een nieuwe html tag ontdekt, namelijk `optgroup`.
+Hiermee is het mogelijk om `options` binnen een `select` te groeperen. Dit was wel een ontdekking voor mij en gaf mij weer het besef dat mijn kennis is html ver is, maar nog steeds ruimte bestaat om te ontdekken.
+
 
 ## Differentiatie
 > donderdag 30 maart 2023
