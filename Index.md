@@ -20,6 +20,59 @@ Dit maakt het proces en mijn code meer helder voor anderen en mijzelf.
 Voor het bouwen ging ik verder waar ik de vorige keer was gebleven. 
 
 ## Integreren
-
+Voor het integreren heb ik gebruik gemaakt van Cyclic en in Visual Studio Code van de module Nodemon die bij iedere save van de `index.js` de site ververste. 
 
 ## Testen
+
+Voor het testen en het gebruiksvriendelijk maken van mijn website voor de oba, heb ik een media query aangemaakt voor het kleur contrast:
+
+```css
+/* Kleurcontrast hoog */
+@media (prefers-contrast: more) {
+  :root {
+        /* kleuren */
+        --c-primary-100: #a00;
+        --c-default: #fff;
+        --c-accent-50: #555;
+        --c-accent-100: #111;
+        --c-invert: #111;
+  }
+}
+```
+
+Ook heb ik diverse testen in Lighthouse uitgevoerd op mobiel en desktop:
+
+### Mobiele test
+
+![Schermafbeelding 2023-04-04 om 11 29 11](https://user-images.githubusercontent.com/89298385/229759037-7e96a0a6-0f65-413a-9104-f0910a298aaf.png)
+
+Bij de eerste mobiele test kreeg ik op performance een score van 100. Eventuele tips die ik kan toepassen op mijn site is het gebruik van HTTP/2 en het verminderen van de server tijd. Hoe ik dit kan toepassen wil ik graag leren in het vervolg. 
+
+![Schermafbeelding 2023-04-04 om 12 07 03](https://user-images.githubusercontent.com/89298385/229759383-9e0f7013-e346-440b-ad8a-d06d68250a6e.png)
+
+Verder kreeg ik nog drie meldingen op het gebied van toegankelijkheid:
+
+* Het formulier van de zoekbalk had geen bijbehorende labels 
+* Linkjes hebben geen herkenbare naam
+* Contrastverhouding is zeer laag (opgelost met het bovenstaande stuk CSS )
+
+De link fout ging over de link terug naar de homepage en heb ik met, helaas, een aria-label weten op te lossen. 
+
+```html
+<header>
+	<section>
+		<a href="/" aria-label="Terug naar de hoofdpagina">
+			[...]
+		</a>
+	</section>
+</header>
+```
+
+Na deze aanpassing kreeg ik een score van 100 & 91:
+
+![Schermafbeelding 2023-04-04 om 12 01 56](https://user-images.githubusercontent.com/89298385/229783546-ff46b899-6fbc-4aee-b984-1a60d01fd4a5.png)
+
+
+
+
+
