@@ -42,8 +42,6 @@ Voor het testen en het gebruiksvriendelijk maken van mijn website voor de oba, h
 
 Ook heb ik diverse testen in Lighthouse uitgevoerd op mobiel en desktop:
 
-### Mobiele test
-
 ![Schermafbeelding 2023-04-04 om 11 29 11](https://user-images.githubusercontent.com/89298385/229759037-7e96a0a6-0f65-413a-9104-f0910a298aaf.png)
 
 Bij de eerste mobiele test kreeg ik op performance een score van 100. Eventuele tips die ik kan toepassen op mijn site is het gebruik van HTTP/2 en het verminderen van de server tijd. Hoe ik dit kan toepassen wil ik graag leren in het vervolg. 
@@ -68,11 +66,10 @@ De link fout ging over de link terug naar de homepage en heb ik met, helaas, een
 </header>
 ```
 
-Na deze aanpassing kreeg ik een score van 100 & 91:
+Na deze aanpassing kreeg ik een score van 100 & 91.
+Op desktop kreeg ik dezelfde score.
 
 ![Schermafbeelding 2023-04-04 om 12 01 56](https://user-images.githubusercontent.com/89298385/229783546-ff46b899-6fbc-4aee-b984-1a60d01fd4a5.png)
-
-
 
 
 
