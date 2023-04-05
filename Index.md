@@ -6,16 +6,40 @@ Voor het analyseren koos ik een nieuwe userstory. Omdat ik hoorde dat er een API
 
 ## Ontwerpen
 
+### Overzichtspagina en detailpagina
+
+Na aanleiding van de vorige sprint werkte ik mijn schets uit waar ik naar toe wilde met mijn ontwerp.
+Zo maakte ik de overzichtspagina en detailpagina op. 
+
+<img width="250" alt="Schermafbeelding 2023-04-05 om 12 49 23" src="https://user-images.githubusercontent.com/89298385/230061270-445f9a09-5ffd-48ff-91b9-adc43268a54c.png">
+
+Ook maakte ik een breakdownschets om weer te geven hoe de zoekbalk eruit zou komen te zien.
+
+<img width="720" alt="Schermafbeelding 2023-04-05 om 12 54 58" src="https://user-images.githubusercontent.com/89298385/230063263-a91bd6b9-d710-4544-a16e-d63be3357424.png">
+
+### Reserveringspagina
+Omdat de gebruiker een reservering moet plaatsen, maakte ik een schets voor een formulier. Ik maakte er een breakdownschets bij hoe het in de html eruit zou komen te zien. Voor de invoervelden maakte ik ook een 
+
+<img width="720" alt="Schermafbeelding 2023-04-05 om 12 50 02" src="https://user-images.githubusercontent.com/89298385/230061612-6d00c432-eb65-4eec-8597-7e0c44263422.png">
+
+<img width="720" alt="Schermafbeelding 2023-04-05 om 12 49 54" src="https://user-images.githubusercontent.com/89298385/230061604-ba45e368-1328-4aa9-ac82-289009dd86c4.png">
+
+<img width="447" alt="Schermafbeelding 2023-04-05 om 12 49 47" src="https://user-images.githubusercontent.com/89298385/230061598-7377d4ba-9a22-49fe-b471-c3a226db2012.png">
+
 Tijdens het ontwerpen maakte ik ook een `control flow` op waarmee de stroming visueel weergegeven kon worden. 
 Dit maakt het proces en mijn code meer helder voor anderen en mijzelf.
 
 ### Sitemap
+Voordat we de workshop over control flows kregen had ik zelf al een sitemap geschetst.
+
+<img width="250" alt="Schermafbeelding 2023-04-05 om 12 49 18" src="https://user-images.githubusercontent.com/89298385/230060764-f1bb9fe2-a6d2-4ddd-b1c0-309808e81ece.png">
+
 
 ![IMG_4900](https://user-images.githubusercontent.com/89298385/229473837-5b769ee3-69e8-4f63-aee3-4d280bdd7916.jpg)
 
 ### Control flow oba
 <img width="540" alt="Schermafbeelding 2023-04-03 om 11 46 58" src="https://user-images.githubusercontent.com/89298385/229474297-6722daea-1b00-43f1-b5ab-3bb1c2725678.png">
-
+ 
 ## Bouwen
 Voor het bouwen ging ik verder waar ik de vorige keer was gebleven. 
 Verder heb ik de site verbetert met een aantal voorbeelden:
@@ -32,6 +56,29 @@ Verder heb ik de site verbetert met een aantal voorbeelden:
 Voor het integreren heb ik gebruik gemaakt van Cyclic en in Visual Studio Code van de module Nodemon die bij iedere save van de `index.js` de site ververste. 
 
 ## Testen
+
+### Test met verschillende devices 
+Mijn product heb ik op twee apparaten getest. Ik heb hem getest op mijn oude Toshiba laptop uit 2015 en op een Geeksphone Revolution uit 2014. 
+Op de Toshiba bleef de site goed overeind staan. Behalve de tussenruimtes van de `articles`. Deze laptop had nog Chrome versie 58 en de `gap` property werd niet in deze versie ondersteund.
+
+<img width="1440" alt="Schermafbeelding 2023-04-05 om 14 00 55" src="https://user-images.githubusercontent.com/89298385/230075761-1e2f019a-dc1f-4bfa-9f3c-43528e2b8e11.png">
+
+https://caniuse.com/flexbox-gap
+
+<img width="1080" alt="Schermafbeelding 2023-04-05 om 14 09 44" src="https://user-images.githubusercontent.com/89298385/230076117-21c35946-85cb-4d78-842a-f9b2906f79ca.png">
+
+Tevens testte ik op de mobiele teelefoon Geeksphone Revolution en die bleef verrassend genoeg goed overeind.
+Hij bleef goed responsive en de functionaliteit bleef ook goed in stand.
+
+<img width="320" alt="Schermafbeelding 2023-04-05 om 14 12 45" src="https://user-images.githubusercontent.com/89298385/230077020-86f93acd-9a88-4821-9fab-c6b344423690.png">
+<img width="320" alt="Schermafbeelding 2023-04-05 om 14 12 28" src="https://user-images.githubusercontent.com/89298385/230077017-abf85ec3-7134-422e-bac2-2b5a084e4cd7.png">
+<img width="320" alt="Schermafbeelding 2023-04-05 om 14 12 35" src="https://user-images.githubusercontent.com/89298385/230077018-75d6e798-090b-4c04-891d-cfe9cd79843c.png">
+
+
+
+
+
+### Test met Google Lighthouse
 
 Voor het testen en het gebruiksvriendelijk maken van mijn website voor de oba, heb ik een media query aangemaakt voor het kleur contrast:
 
