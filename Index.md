@@ -72,6 +72,12 @@ window.addEventListener("load", () => {
 })
 ```
 
+<img width="1280" alt="Schermafbeelding 2023-04-05 om 14 33 23" src="https://user-images.githubusercontent.com/89298385/230082130-91a099e5-9f30-47f6-bd0a-4ed096b4afc1.png">
+
+<img width="1280" alt="Schermafbeelding 2023-04-05 om 14 33 16" src="https://user-images.githubusercontent.com/89298385/230082114-0c029097-927d-400b-bee6-45bcae2142da.png">
+
+
+
 ### Reserveringspagina
 
 ### Contrast vergroting en verminderde animaties
