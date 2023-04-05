@@ -34,7 +34,6 @@ Voordat we de workshop over control flows kregen had ik zelf al een sitemap gesc
 
 <img width="250" alt="Schermafbeelding 2023-04-05 om 12 49 18" src="https://user-images.githubusercontent.com/89298385/230060764-f1bb9fe2-a6d2-4ddd-b1c0-309808e81ece.png">
 
-
 ![IMG_4900](https://user-images.githubusercontent.com/89298385/229473837-5b769ee3-69e8-4f63-aee3-4d280bdd7916.jpg)
 
 ### Control flow oba
@@ -45,12 +44,63 @@ Voor het bouwen ging ik verder waar ik de vorige keer was gebleven.
 Verder heb ik de site verbetert met een aantal voorbeelden:
 
 ### Routes in Node
+Om de refactoring te verbeteren heb ik meerdere statements opgesplitst in meerdere bestanden om zo de intensiteit van de index te verminderen. Zo importeerde ik de bestanden:
+
+```js
+// Importeert bestanden via routes
+import indexRoute from './routes/index.js';
+import categoryRoute from './routes/categorie.js';
+import itemRoute from './routes/item.js';
+import reservationRoute from './routes/reservering.js';
+```
+
+En ik stelde de routes in:
+```js
+// Stelt de routes in
+server.use('/', indexRoute)
+server.get('/categorieen', categoryRoute)
+server.get('/item', itemRoute)
+server.get('/reserveren', reservationRoute)
+```
 
 ### Zoekbalk
+Ik wilde een zoekfunctionaliteit verwerken zodat gebruikers kunnen zoeken naar boeken. Dit is mij gelukt met client-side javascript. Ik heb rekening gehouden met gebruikers die geen client-side javascript willen gebruiken. De zoekbalk staat standaard ingesteld op een `hide` class en wanneer Javascript aan staat, haalt die die class weg.
+
+```js
+window.addEventListener("load", () => {
+	searchBar.classList.remove('hide')
+})
+```
 
 ### Reserveringspagina
 
 ### Contrast vergroting en verminderde animaties
+Omdat ik mijn website toegankelijker wilde maken, had ik in `css` twee media queries aangemaakt. Eén voor het vergroten van contrast en één voor het verminderen van animaties en beweging.
+
+```css
+/* Kleurcontrast hoog */
+@media (prefers-contrast: more) {
+  :root {
+        /* kleuren */
+        --c-primary-100: #a00;
+        --c-default: #fff;
+        --c-accent-50: #555;
+        --c-accent-100: #111;
+        --c-invert: #111;
+  }
+}
+
+/* Verminderde animaties */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    /* animaties */
+    --a-quick: 0.01s;
+    --a-default: 0.01s;
+    --a-medium: 0.01s;
+    --a-large: 0.01s;
+  }
+}
+```
 
 ## Integreren
 Voor het integreren heb ik gebruik gemaakt van Cyclic en in Visual Studio Code van de module Nodemon die bij iedere save van de `index.js` de site ververste. 
