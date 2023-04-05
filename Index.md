@@ -18,6 +18,15 @@ Dit maakt het proces en mijn code meer helder voor anderen en mijzelf.
 
 ## Bouwen
 Voor het bouwen ging ik verder waar ik de vorige keer was gebleven. 
+Verder heb ik de site verbetert met een aantal voorbeelden:
+
+### Routes in Node
+
+### Zoekbalk
+
+### Reserveringspagina
+
+### Contrast vergroting en verminderde animaties
 
 ## Integreren
 Voor het integreren heb ik gebruik gemaakt van Cyclic en in Visual Studio Code van de module Nodemon die bij iedere save van de `index.js` de site ververste. 
