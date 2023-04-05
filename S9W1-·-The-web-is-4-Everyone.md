@@ -47,6 +47,8 @@ server.post("/reserveren", (request, response) => {
 ## Workshop over Progressive enhancement
 > donderdag 23 maart 2023
 
+
+
 ## Code & Design-review
 > vrijdag 24 maart 2023
 
