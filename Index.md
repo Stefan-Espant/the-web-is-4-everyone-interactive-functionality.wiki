@@ -108,6 +108,11 @@ Omdat ik mijn website toegankelijker wilde maken, had ik in `css` twee media que
 }
 ```
 
+Voorbeeld hoe de website eruit ziet als het contrast is verhoogd n.a.v. de besturingssysteem instelling:
+
+<img width="1280" alt="Schermafbeelding 2023-04-05 om 14 36 57" src="https://user-images.githubusercontent.com/89298385/230082513-56a007d0-ff2b-4af7-8f91-18f0290317e5.png">
+
+
 ## Integreren
 Voor het integreren heb ik gebruik gemaakt van Cyclic en in Visual Studio Code van de module Nodemon die bij iedere save van de `index.js` de site ververste. 
 
