@@ -1,13 +1,33 @@
 ## Workshop State, Flow en Feedback
 > maandag 3 april 2023
 
-Vandaag kregen we een workshop over de control flow. Een methode hoe de structuur, logica en stroming van het process in Node visueel  weergegeven kan worden. 
+Vandaag kregen we een workshop over de control flow. Een methode hoe de structuur, logica en stroming van het proces in Node visueel  weergegeven kan worden. Ook was het mij vandaag gelukt om de boeken op te halen op het id in plaats van het isbn nummer van een boek. Dit was een doorbraak voor mij. 
+
+```js
+// Maakt een route voor de detailpagina
+item.get("/item", async (request, response) => {
+	let id = request.query.id || "|oba-catalogus|279240";
+
+	let uniqueQuery = "?id=";
+	const uniqueUrl =
+		urlBase + uniqueQuery + id + urlKey + urlOutput;
+```
 
 ## Differentiatie
 > dinsdag 4 april 2023
 
+Tijdens het coderen vanuit huis wilde ik mijn code refactoren en mijn code opdelen om mijn `index.js` opschonen. 
+Ik baseerde mijn code op het [Voorbeeld](https://github.com/ju5tu5/the-web-is-for-everyone-interactive-functionality/blob/main/server.js)
+van mijn docent. Hier liep ik vast omdat de code vrijwel overeenkwam met het voorbeeld. Ik stelde deze vraag in het discord-kanaal van onze opleiding en mijn medestudent Luuk kwam met de oplossing om `server.get` te gebruiken in plaats van `server.use`. Dit was de oplossing.
+
+<img width="720" alt="Schermafbeelding 2023-04-05 om 10 55 09" src="https://user-images.githubusercontent.com/89298385/230032372-386144d6-ae39-4bc5-8cc7-9509c6f64726.png">
+
+
 ## Wrap-up
 > woensdag 5 april 2023
+
+Vandaag was de laatste dag van de sprint. Ik benutte vandaag om de wiki in orde te maken. 
+
 
 
 ## Sprint review met de opdrachtgever & Retrospect 
