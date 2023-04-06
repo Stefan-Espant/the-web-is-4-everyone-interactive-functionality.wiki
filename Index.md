@@ -76,8 +76,6 @@ window.addEventListener("load", () => {
 
 <img width="1280" alt="Schermafbeelding 2023-04-05 om 14 33 16" src="https://user-images.githubusercontent.com/89298385/230082114-0c029097-927d-400b-bee6-45bcae2142da.png">
 
-
-
 ### Reserveringspagina
 
 ### Contrast vergroting en verminderde animaties
@@ -115,6 +113,12 @@ Voorbeeld hoe de website eruit ziet als het contrast is verhoogd n.a.v. de bestu
 
 ## Integreren
 Voor het integreren heb ik gebruik gemaakt van Cyclic en in Visual Studio Code van de module Nodemon die bij iedere save van de `index.js` de site ververste. 
+
+Ook heb ik mijn site door de w3 validator gehaald. Daar kwamen bijna geen errors uit, op 1 foutmelding na. 
+Het gaf aan dat het niet toegestaan is om `|` te gebruiken in een link. Het ding is voornamelijk dat ik daar geen invloed in heb omdat de link vanuit de API word gegenereerd. Ik hoop in de toekomst achter het antwoord te komen om met bijvoorbeeld Javascript dit karakter eruit te filteren. 
+
+<img width="1385" alt="Schermafbeelding 2023-04-05 om 11 31 44" src="https://user-images.githubusercontent.com/89298385/230305398-5bc6edd0-4fdf-4677-957d-0f9ccc717e0a.png">
+
 
 ## Testen
 
