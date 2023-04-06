@@ -27,6 +27,11 @@ van mijn docent. Hier liep ik vast omdat de code vrijwel overeenkwam met het voo
 > woensdag 5 april 2023
 
 Vandaag was de laatste dag van de sprint. Ik benutte vandaag om de wiki in orde te maken. 
+Ook had ik vandaag in `css` twee media-queries aangemaakt voor het verhogen van het contrast en het verminderen van beweging en animaties. 
+
+<img width="1280" alt="Schermafbeelding 2023-04-05 om 14 33 23" src="https://user-images.githubusercontent.com/89298385/230304476-6f826370-43e7-475e-af22-548a12f29586.png">
+
+<img width="1280" alt="Schermafbeelding 2023-04-05 om 14 36 57" src="https://user-images.githubusercontent.com/89298385/230304481-d71a55ea-85c1-4f04-9f59-80ebca9778d6.png">
 
 
 
