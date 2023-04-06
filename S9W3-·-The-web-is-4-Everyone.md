@@ -33,11 +33,13 @@ Ook had ik vandaag in `css` twee media-queries aangemaakt voor het verhogen van 
 
 <img width="1280" alt="Schermafbeelding 2023-04-05 om 14 36 57" src="https://user-images.githubusercontent.com/89298385/230304481-d71a55ea-85c1-4f04-9f59-80ebca9778d6.png">
 
-
-
 ## Sprint review met de opdrachtgever & Retrospect 
 > donderdag 6 april 2023
 
+Vandaag was het dan zover: de sprint review met de opdrachtgever en de retrospect. 
+Onze review van de oba werd via Microsoft Teams gehouden en we kregen allemaal veel feedback. 
+
+<img width="1080" alt="Schermafbeelding 2023-04-06 om 11 24 26" src="https://user-images.githubusercontent.com/89298385/230335346-45280396-f660-452f-b828-34fa39d337ef.png">
 
 ## Goede vrijdag
 > vrijdag 7 april
