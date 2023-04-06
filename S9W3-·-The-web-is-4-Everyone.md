@@ -41,6 +41,9 @@ Onze review van de oba werd via Microsoft Teams gehouden en we kregen allemaal v
 
 <img width="1080" alt="Schermafbeelding 2023-04-06 om 11 24 26" src="https://user-images.githubusercontent.com/89298385/230335346-45280396-f660-452f-b828-34fa39d337ef.png">
 
+<img width="1080" alt="Schermafbeelding 2023-04-06 om 13 44 42" src="https://user-images.githubusercontent.com/89298385/230367266-b5b5f2f7-2013-4db7-b37c-0d15cb7d9511.png">
+
+
 ## Goede vrijdag
 > vrijdag 7 april
 
